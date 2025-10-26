@@ -1,0 +1,30 @@
+# Rust build artifacts
+rust/target/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+
+# Build outputs
+output.txt
+
+# macOS
+.DS_Store
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vs/
+
+# Temporary files
+*.tmp
+*.log
